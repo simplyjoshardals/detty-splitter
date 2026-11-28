@@ -6,18 +6,6 @@ A free, no-signup web tool that prices a Lagos Detty December trip, splits it be
 
 > Status: live. Launched 28 Nov 2026.
 
-## Demo
-
-<!-- TODO: add the two clips to docs/demo/. Capture notes are in BUILD_PLAN §5. -->
-
-**Edit and switch currency** (about 10 seconds): pick a preset, change one price, switch ₦ to $ to £. Shows that it is instant and that the tier stays the same.
-
-![Editing prices and switching currency](docs/demo/instant.gif)
-
-**The full loop** (about 20 seconds): edit, copy the link, open it on a second phone, export a receipt.
-
-![Edit, share link, export receipt](docs/demo/full-loop.gif)
-
 ## What it does
 
 - **Three presets** (Outside on a Budget, Soft Life Standard, Full IJGB / Baller Mode) fill five cost buckets: stay, events, tables, transport and food. Every bucket is unit price × quantity, and the numbers are round estimates, labelled as such, not quotes.
@@ -181,18 +169,6 @@ The idea is a **POS slip that just printed your December debit alert, on a danfo
 - **Type:** Bungee for words, Space Mono for body text and all numbers. Space Mono's ₦ looked like a `#` at small sizes, so a one-glyph subset of Space Grotesk (about 1 KB) draws it.
 - **Signature pieces:** route plates for the presets, a black "damage meter" fare bar with yellow digits, a speckled red rubber-stamp tier verdict, and a debit-alert voice on the receipt.
 - **Flat and fast:** borders, bands and one hard shadow. No blur, glow or gradients. Number inputs and steppers stay deliberately plain.
-
-<!-- TODO: add these screenshots to docs/screenshots/ at about 390px wide, same theme and same preset (Soft Life Standard) in each. -->
-
-| Screen | What to capture |
-|---|---|
-| ![Home](docs/screenshots/home.png) | **Home** on first load: danfo header, route plates and the live receipt. |
-| ![Editing](docs/screenshots/edit.png) | **Editing:** a bucket with a price changed and an input hint showing (for example the max-value message). |
-| ![Rates](docs/screenshots/rates.png) | **Rates panel** open, with a custom rate and the "Custom rates" tag. |
-| ![Meter](docs/screenshots/meter.png) | **Damage meter** at the bottom while the page is scrolled to the buckets. |
-| ![Receipt](docs/screenshots/receipt.png) | **Exported receipt PNG** with the tier stamp and balance line. |
-| ![Dark mode](docs/screenshots/dark.png) | **Dark mode** of the home screen, to show the cream receipt staying cream. |
-| ![Bad link](docs/screenshots/bad-link.png) | **Bad link notice:** open a tampered link and capture the "couldn't read that link" message. |
 
 ## Project structure
 
